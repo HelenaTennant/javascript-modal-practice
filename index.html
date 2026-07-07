@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Modal Practice</title>
+    <link rel="shortcut icon" href="js111.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <div class="modal hidden">
+      <div class="modal__block">
+        <h1 class="modal__title">Заголовок модального окна</h1>
+        <button class="modal__close modal__x">&#10006;</button>
+      </div>
+      <p class="modal__descr">
+        Далеко-далеко за словесными горами в стране гласных и согласных живут
+        рыбные тексты. Залетают собрал ему которое, ручеек толку использовало
+        повстречался текст родного!
+      </p>
+      <div class="modal__image">
+        <img class="img" src="https://picsum.photos/700/700" alt="" />
+      </div>
+      <div class="modal__random-image">
+        <button class="modal__btn-random">Обновить изображение</button>
+        <button class="modal__close modal__close--btn">Закрыть</button>
+      </div>
+    </div>
+    <div class="overlay hidden"></div>
+    <button class="btn">Показать модальное окно</button>
+  </body>
+</html>

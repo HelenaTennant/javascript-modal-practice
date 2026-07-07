@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+}
+body {
+  background-color: #111;
+  color: white;
+  font-size: 1.5rem;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+button {
+  display: block;
+  cursor: pointer;
+  border: none;
+}
+.modal {
+  width: min(50rem, calc(100% - 3rem));
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 2rem;
+  border: 0.2rem solid #676867;
+  z-index: 2;
+}
+.modal__block {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.modal__title {
+  font-size: 2.5rem;
+}
+
+.modal__x {
+  background-color: transparent;
+  color: white;
+  font-size: 2.5rem;
+}
+.modal__descr {
+  line-height: 2rem;
+  margin-bottom: 2rem;
+}
+.modal__image {
+  max-width: 100%;
+  height: 20rem;
+  margin-bottom: 2rem;
+}
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+.modal__random-image {
+  display: flex;
+  justify-content: end;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.modal__random-image button {
+  padding: 1rem;
+  font-size: 1.6rem;
+  font-weight: 700;
+  border-radius: 0.5rem;
+}
+.modal__btn-random {
+  background-color: #676867;
+  color: white;
+  transition: all 0.3s;
+}
+.modal__btn-random:hover {
+  background-color: rebeccapurple;
+}
+
+.modal__close--btn {
+  background-color: #676867;
+  color: white;
+  transition: all 0.3s;
+}
+.modal__close--btn:hover {
+  background-color: rebeccapurple;
+}
+
+.btn {
+  position: relative;
+  padding: 1rem;
+  background-color: #676867;
+  color: white;
+  margin: 4rem 2rem;
+  border-radius: 0.5rem;
+  font-size: 2rem;
+  z-index: 2;
+}
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+.hidden {
+  display: none;
+}
